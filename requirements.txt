@@ -1,0 +1,24 @@
+# Core AI & LangGraph
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langgraph>=0.2.0
+
+# API Framework
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+
+# Configuration & Data Validation
+pydantic-settings>=2.5.0
+
+# Frontend Dashboard
+streamlit>=1.38.0
+streamlit-extras>=0.4.0
+
+# Async HTTP Client (Feishu API)
+httpx>=0.27.0
+
+# Environment Variables
+python-dotenv>=1.0.0
+
+# Database
+pymysql>=1.1.0

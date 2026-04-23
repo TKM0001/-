@@ -1,0 +1,55 @@
+# ============================================================
+# Decision-Dashboard Git 忽略规则
+# ============================================================
+
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# ---- 虚拟环境 ----
+.venv/
+venv/
+env/
+
+# ---- IDE / 编辑器 ----
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ---- 日志文件 ----
+*.log
+app.log
+streamlit.log
+
+# ---- 调试数据（含webhook明文）----
+_live_debug/
+
+# ---- 数据库文件 ----
+*.db
+*.sqlite
+*.sqlite3
+data/*.db
+
+# ---- CodeBuddy 内部 ----
+.codebuddy/
+
+# ---- 环境配置（含密钥）----
+.env
+.env.*
+!.env.example
+
+# ---- OS 生成文件 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- 临时文件 ----
+*.tmp
+*.bak
+*.swp
+*~
